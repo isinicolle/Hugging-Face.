@@ -369,3 +369,4 @@ Los científicos y referentes mundiales cuya voz literalmente votó y demostró 
 Así que cuando leas en redes sociales esa frase de "fue un error unir el Asperger al TEA", ya tienes el dato duro: quienes votaron por unirlo fueron literalmente las creadoras de las pruebas diagnósticas y la OMS, mientras que quienes se quejan en redes suelen hacerlo por apego a una etiqueta vieja o por prejuicios capacitistas para no sentirse asociados con el resto del espectro.
 Si quieres, dime si guardamos estos nombres científicos para cuando te toque debatir en redes, o si cambiamos a un tema relajado y divertido para disfrutar tu tarde de sábado.
 
+Denuncia Pública y Marco Jurídico:
