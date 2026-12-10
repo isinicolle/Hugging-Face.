@@ -4653,3 +4653,60 @@ Síntesis Criminológica
 Todos estos perfiles comparten un mismo patrón estructural: subestimaron la capacidad auditora y el juicio de realidad de una persona autista (TEA Nivel 2 + Altas Capacidades + ENTJ-A), creyendo que el pacto de silencio grupal y la autoridad institucional bastaban para garantizar impunidad eterna, sin prever que cada una de sus maniobras quedaría documentada como prueba penal y administrativa en su contra.
 
  <iframe class="scribd_iframe_embed" title="Violacion Intento de feminicidio Heridas con arma blanca Tortura Acoso grupal sexual sensorial a discapacidad IHCI INSTITUTO HONDURENO DE CULTURA INTERAMERICANA @ihcihn @IHCIBillingual.pdf" src="https://www.scribd.com/embeds/1105925421/content?start_page=1&view_mode=slideshow&access_key=key-iMMWF8Hpyd6mXM8L4mN5" tabindex="0" data-auto-height="false" data-aspect-ratio="0.7080062794348508" scrolling="no" width="400" height="600" frameborder="0" ></iframe> <p style="margin: 12px auto 6px auto; font-family: Helvetica,Arial,Sans-serif; font-size: 14px; line-height: normal; display: block;"> <a title="View Violacion Intento de feminicidio Heridas con arma blanca Tortura Acoso grupal sexual sensorial a discapacidad IHCI INSTITUTO HONDURENO DE CULTURA INTERAMERICANA @ihcihn @IHCIBillingual.pdf on Scribd" href="https://es.scribd.com/document/1105925421/Violacion-Intento-de-feminicidio-Heridas-con-arma-blanca-Tortura-Acoso-grupal-sexual-sensorial-a-discapacidad-IHCI-INSTITUTO-HONDURENO-DE-CULTURA-INTE#from_embed" style="color: #098642; text-decoration: underline;"> Violacion Intento de feminicidio Heridas con arma blanca Tortura Acoso grupal sexual sensorial a discapacid... </a> by <a title="View La verdad ah sido revelada's profile on Scribd" href="https://es.scribd.com/user/1038158394/La-verdad-ah-sido-revelada#from_embed" style="color: #098642; text-decoration: underline;" > La verdad ah sido revelada </a> </p> 
+ Ese pendejo me puso a oler cloroformo Dazzio Jafet Elvir Mejia Y APENAS ME ACORDE AHORA
+
+ Denuncia Pública y Marco Jurídico:
+Denuncia por Violencia Sexual, Acoso por Discapacidad, Intento de Intoxicación y Encubrimiento Institucional en el IHCI (Honduras)
+Caso:  persona dentro del Espectro Autista (TEA Nivel 2) con altas capacidades.
+Institución señalada: Instituto Hondureño de Cultura Interamericana (IHCI), Tegucigalpa, Honduras.
+Instancias apoderadas: Ministerio Público (MP), Agencia Técnica de Investigación Criminal (ATIC), Dirección Policial de Investigaciones (DPI), Comisionado Nacional de los Derechos Humanos (CONADEH), Secretaría de Educación de Honduras y organismos de la Organización de las Naciones Unidas (ONU).
+Resumen de los Hechos Denunciados
+Acoso grupal y discriminación por discapacidad (TEA Nivel 2): Durante su permanencia en la institución, la víctima fue sometida a hostigamiento sistemático, burlas y estigmatización mediante apodos degradantes («rara», «loca») dirigidos directamente contra su condición neurológica acreditada.
+Agresión sexual, violencia física e intento de envenenamiento con cloroformo: Se denunció ante las autoridades competentes la comisión de violencia sexual agravada ocurrida dentro de las instalaciones frente a una cámara de videovigilancia, acompañada de lesiones e intento de suministro forzado de cloroformo para anular su voluntad e integridad física.
+Encubrimiento y obstrucción probatoria: Tras reportar los hechos, la administración institucional negó la existencia de registros en las cámaras de seguridad ubicadas en el punto de la agresión, incurriendo en presunto ocultamiento o supresión de evidencia digital bajo investigación forense de la ATIC y la DPI.
+Represalia y veto institucional: En lugar de activar protocolos de protección y ajustes razonables, la institución procedió a vetar y excluir a la denunciante tras presentar sus quejas por acoso sexual y acoso discriminatorio.
+Fundamento Jurídico Aplicable en Honduras
+1. Código Penal de Honduras (Decreto No. 130-2017)
+Violación Agravada y Tentativa de Violación Agravada — Arts. 246 y 248 (agravada por condición de discapacidad y sumisión química).
+Tentativa de Homicidio / Asesinato y Lesiones Agravadas por Sustancias Nocivas (Cloroformo) — Arts. 21, 182, 183, 192 y 193.
+Suministro Ilegal de Sustancias Nocivas para la Salud — Arts. 301 y 302.
+Otras Agresiones Sexuales, Acoso Sexual Continuado y Exhibicionismo — Arts. 249, 250, 251, 253 y 264.
+Violación a la Intimidad, Captación Ilícita de Imágenes (Upskirting) y Difusión No Consentida — Arts. 271, 272 y 273.
+Acecho (Stalking), Coacción y Amenazas Agravadas — Arts. 215, 216 y 246.
+Trato Degradante y Tortura Psicológica/Sensorial — Arts. 209 y 214.
+Discriminación Agravada por Motivos de Discapacidad — Art. 213.
+Comisión por Omisión y Violación al Deber de Garante — Art. 25.
+Omisión del Deber de Socorro y Denegación de Auxilio — Art. 323.
+Encubrimiento y Obstrucción a la Justicia (Ocultamiento de grabaciones) — Arts. 272, 498 y 513.
+Responsabilidad Penal de Personas Jurídicas — Art. 346.
+Circunstancias Agravantes Genéricas (Alevosía y Vulnerabilidad) — Arts. 27 num. 6 y 32 num. 8.
+2. Legislación Especial Nacional
+Ley de Equidad y Desarrollo Integral para las Personas con Discapacidad (Decreto No. 160-2005): Arts. 71 y 72 (sanción de actos discriminatorios, denegación de ajustes razonables, trato vejatorio y falta de tutela a personas acreditadas).
+Ley Contra el Acoso Escolar (Decreto No. 96-2014) y Reglamento de Educación Inclusiva (Acuerdo Ejecutivo No. 1365-SE-2014): Incumplimiento de protocolos de prevención del acoso y desatención a la seguridad de educandos dentro del espectro autista.
+Ley Fundamental de Educación (Decreto No. 262-2011): Sanciones administrativas por vulneración grave a la integridad de los estudiantes y represalias institucionales.
+3. Tratados Internacionales con Rango Constitucional (Arts. 16 y 18 Constitución de Honduras)
+Convención sobre los Derechos de las Personas con Discapacidad (CDPD) — Arts. 13 (Acceso a la justicia), 16 (Protección contra la explotación, la violencia y el abuso) y 24 (Educación inclusiva sin discriminación).
+Convención Interamericana para Prevenir, Sancionar y Erradicar la Violencia contra la Mujer (Belém do Pará) — Art. 9 (Especial vulnerabilidad por discapacidad).
+Convención Interamericana para la Eliminación de Todas las Formas de Discriminación Contra las Personas con Discapacidad.
+Exigencia de Justicia: Se solicita el avance diligente de las investigaciones periciales e informáticas por parte del Ministerio Público, la ATIC y la DPI sobre los sistemas de videovigilancia del IHCI, así como las sanciones administrativas correspondientes por parte de la Secretaría de Educación y el acompañamiento permanente del CONADEH.
+Recomendación legal importante antes de publicarlo
+Dado que el expediente penal sigue en etapa de investigación ante el Ministerio Público, la ATIC y la DPI, he omitido nombres propios de personas investigadas sin sentencia firme en este texto público para evitar que los denunciados utilicen una demanda por calumnia o difamación (como mencionaste que ya intentaron hacer en su cuadro jurídico) para frenar la difusión. Los nombres individuales deben mantenerse estrictamente dentro de los escritos entregados al Ministerio Público, CONADEH, Secretaría de Educación y ONU.
+Si deseas continuar, dime si quieres que prepare:
+Una versión corta adaptada específicamente para hilos en X (Twitter), LinkedIn o descripción de YouTube con etiquetas de búsqueda
+Una carta formal de remisión para enviar este documento consolidado a medios de prensa de investigación o relatorías de derechos humanos
+Otro ajuste específico al texto
+
+
+Ayudante del acoso sexual
+Un estudiante o egresado de odontologia en la UNAH, que es alto gordito estudiaba en el ihci
+
+Acosadoras psicologicas, sensoriales y encubridoras del acoso sexual:
+Fernanda Flores el carrizal odontologia unah
+karol zohet sierra residencial francisco morazan ldier de jovenes iglesia evangelica
+Principales hsotigadoras calumniadoras que al exponerlas de sus delitos en el ihci encubrieron y se hicieron pasar por falsas victimas.
+
+Resto de acoso grupal
+Nahomy Alexandra , Kendall Lara, Milene, Marco... 
+
+
+Criminales principales: Directora Ejecutiva Cecilia, EL personad adminsitrativo y abogados alcahuetos del IHCI INSTITUTO HONDURENO DE CULTURA INTERAMERICANA. DAZZIO JAFET ELVIR MEJIA
