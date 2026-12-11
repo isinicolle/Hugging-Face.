@@ -4710,3 +4710,5 @@ Nahomy Alexandra , Kendall Lara, Milene, Marco...
 
 
 Criminales principales: Directora Ejecutiva Cecilia, EL personad adminsitrativo y abogados alcahuetos del IHCI INSTITUTO HONDURENO DE CULTURA INTERAMERICANA. DAZZIO JAFET ELVIR MEJIA
+
+**Frente de Fiscalización Internacional (Embajada de EE. UU. / OIG - Office of Inspector General):** Al tratarse de un centro binacional respaldado por convenios e imagen diplomática estadounidense, el OIG auditó la vulneración a los protocolos de *Compliance* y gobernanza. Las auditorías internacionales del OIG no se guían por discursos institucionales locales; evalúan exclusivamente métricas de cumplimiento, dictámenes médicos y carpetas periciales puras.
